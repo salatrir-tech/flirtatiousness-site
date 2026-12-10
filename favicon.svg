@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Flirtatiousness emblem">
 <rect x="1.5" y="1.5" width="45" height="45" rx="11" fill="#3a1226"/>
-<circle cx="19" cy="24" r="10.5" fill="none" stroke="#f0d98c" stroke-width="2.4" opacity="0.95"/>
-<circle cx="29" cy="24" r="10.5" fill="none" stroke="#8a2f5c" stroke-width="2.4" opacity="0.95"/>
-<circle cx="24" cy="24" r="1.9" fill="#f0d98c"/>
+<circle cx="19" cy="24" r="9.6" fill="none" stroke="#f0d98c" stroke-width="3.6" opacity="0.95"/>
+<circle cx="29" cy="24" r="9.6" fill="none" stroke="#8a2f5c" stroke-width="3.6" opacity="0.95"/>
+<circle cx="24" cy="24" r="2.3" fill="#f0d98c"/>
 </svg>
