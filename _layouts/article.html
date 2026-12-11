@@ -1,0 +1,31 @@
+{% assign slug = page.slug | default: page.basename_without_ext %}
+{% assign canon = "https://flirtatiousness.com/articles/" | append: slug | append: ".html" %}
+{% assign ttl = page.title | append: " | Flirtatiousness" %}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ ttl }}</title><meta name="description" content="{{ page.desc }}"><link rel="canonical" href="{{ canon }}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Flirtatiousness">
+<meta property="og:title" content="{{ ttl }}">
+<meta property="og:description" content="{{ page.desc }}">
+<meta property="og:url" content="{{ canon }}">
+{% if page.og %}<meta property="og:image" content="https://flirtatiousness.com{{ page.og }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://flirtatiousness.com{{ page.og }}">
+{% else %}<meta name="twitter:card" content="summary">
+{% endif %}<meta name="twitter:title" content="{{ ttl }}">
+<meta name="twitter:description" content="{{ page.desc }}">
+<link rel="stylesheet" href="/style.css?v=1"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head><body><header class="site"><div class="wrap bar"><a class="brand" href="/" aria-label="Flirtatiousness home"><img src="/logo.svg" alt="Flirtatiousness" width="300" height="48" style="height:38px;width:auto;display:block"></a><nav><a href="/">Home</a><a href="/articles.html" class="on">Articles</a><a href="/products.html">Products we link to</a><a href="/about.html">About</a></nav></div></header><main class="wrap"><article>
+<h1>{{ page.title }}</h1>
+<p class="meta">{{ page.section | default: "Relationships" }} &middot; {{ page.read | default: "6" }} minute read</p>
+{{ content }}
+<div class="note"><strong>General information only.</strong> This is not therapy, counselling or a diagnosis of any particular person. Nothing here promises a particular person's response.</div>
+<p class="disc">Written with AI assistance and reviewed by the site owner. No product is needed to use anything here. Where a link is an affiliate link, it is marked as one on the page it leads to.</p>
+</article><div class="share" aria-label="Share this page">
+<span class="share-t">Share</span>
+<a class="share-a" href="https://wa.me/?text={{ page.title | url_encode }}%20{{ canon | url_encode }}" target="_blank" rel="noopener nofollow" aria-label="Share on WhatsApp"><span>WhatsApp</span></a>
+<a class="share-a" href="https://www.facebook.com/sharer/sharer.php?u={{ canon | url_encode }}" target="_blank" rel="noopener nofollow" aria-label="Share on Facebook"><span>Facebook</span></a>
+<a class="share-a" href="https://twitter.com/intent/tweet?url={{ canon | url_encode }}&amp;text={{ page.title | url_encode }}" target="_blank" rel="noopener nofollow" aria-label="Share on X"><span>X</span></a>
+<a class="share-a" href="https://t.me/share/url?url={{ canon | url_encode }}&amp;text={{ page.title | url_encode }}" target="_blank" rel="noopener nofollow" aria-label="Share on Telegram"><span>Telegram</span></a>
+<details class="share-copy"><summary>Copy link</summary><input type="text" readonly value="{{ canon }}" aria-label="Page address"></details>
+</div>
+</main><footer><div class="wrap"><p><strong>Flirtatiousness</strong> is an independent information site about flirting and attraction. Not therapy, coaching or medical advice. Some links are affiliate links and are marked as such. Text is written with AI assistance and reviewed by the site owner.</p><p>Contact: <a href="mailto:salatrir@gmail.com">salatrir@gmail.com</a> | <a href="https://wa.me/212612605737">WhatsApp +212 612 605 737</a> | <a href="/about.html">About and disclosure</a> | <a href="https://app.pagescms.org" rel="nofollow" style="opacity:.6;font-size:.85em">Admin</a></p></div></footer></body></html>
